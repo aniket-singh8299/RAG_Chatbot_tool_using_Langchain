@@ -1,0 +1,12 @@
+flask==3.1.0
+flask-cors==5.0.1
+groq==0.16.0
+python-dotenv==1.0.1
+pypdf==5.3.1
+pandas==2.2.3
+langchain==0.3.20
+langchain-community==0.3.19
+langchain-groq==0.2.5
+sentence-transformers==3.4.1
+faiss-cpu==1.10.0
+
